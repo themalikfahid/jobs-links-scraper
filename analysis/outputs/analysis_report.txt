@@ -1,0 +1,68 @@
+================================================================================
+JOB MARKET ANALYSIS REPORT
+Generated: 2026-03-18 00:43:30
+================================================================================
+
+DATA OVERVIEW
+----------------------------------------
+Total Jobs Analyzed: 15
+Unique Companies: 15
+Unique Locations: 11
+
+TOP IN-DEMAND SKILLS
+----------------------------------------
+  Python: 6 postings
+  Sql: 6 postings
+  Aws: 5 postings
+  Docker: 4 postings
+  Postgresql: 3 postings
+  Javascript: 3 postings
+  Git: 3 postings
+  Kafka: 2 postings
+  React: 2 postings
+  Machine Learning: 2 postings
+
+TOP JOB MARKETS
+----------------------------------------
+  Remote: 4 postings
+  San Francisco CA: 2 postings
+  New York NY: 1 postings
+  Austin TX: 1 postings
+  Seattle WA: 1 postings
+  Palo Alto CA: 1 postings
+  Boston MA: 1 postings
+  Chicago IL: 1 postings
+  San Jose CA: 1 postings
+  Mountain View CA: 1 postings
+
+TOP HIRING COMPANIES
+----------------------------------------
+  TechCorp: 1 job postings
+  DataSystems Inc: 1 job postings
+  InnovateTech: 1 job postings
+  WebStudio: 1 job postings
+  AI Innovations: 1 job postings
+  StartupXYZ: 1 job postings
+  CloudSystems: 1 job postings
+  MobileFirst Corp: 1 job postings
+  DesignStudio: 1 job postings
+  TestCorp: 1 job postings
+
+EMPLOYMENT TYPE DISTRIBUTION
+----------------------------------------
+  Full-time: 14 (93.3%)
+  Internship: 1 (6.7%)
+
+ENTRY-LEVEL OPPORTUNITIES
+----------------------------------------
+  Total Entry-Level Roles: 3 (20.0%)
+  Top Entry-Level Positions:
+    - Junior Developer: 1
+    - Junior Data Analyst: 1
+    - DevOps Intern: 1
+
+STATISTICS
+----------------------------------------
+Jobs with salary info: 15
+
+================================================================================

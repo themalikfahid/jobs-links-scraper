@@ -1,0 +1,1 @@
+# Scrapy job scraper package
